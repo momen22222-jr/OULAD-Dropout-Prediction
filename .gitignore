@@ -11,3 +11,9 @@ __pycache__/
 # Virtual environments
 venv/
 .env
+
+# macOS files
+.DS_Store
+
+# macOS files
+.DS_Store
