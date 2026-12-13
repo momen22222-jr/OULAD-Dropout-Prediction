@@ -1,0 +1,13 @@
+# Original OULAD dataset
+data/original/
+
+# Generated processed datasets
+data/processed/
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.env
