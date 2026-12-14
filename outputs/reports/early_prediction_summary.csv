@@ -1,0 +1,13 @@
+metric,value
+cutoff_day_exclusive,28
+prediction_point,start of day 28 (after day 27)
+student_vle_rows_full,9868110
+student_vle_rows_early,2628891
+student_vle_clicks_full,38343063
+student_vle_clicks_early,9619516
+daily_early_rows,409475
+student_presentations_with_early_activity,28774
+student_presentations_with_activity_full_course,29228
+student_presentations_first_active_after_cutoff,454
+early_date_min,-25
+early_date_max,27

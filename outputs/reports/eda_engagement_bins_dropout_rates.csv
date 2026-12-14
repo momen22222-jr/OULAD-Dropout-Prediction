@@ -1,0 +1,33 @@
+feature,bin,n,dropouts,dropout_rate
+total_clicks_early,"(-1.0, 0.0]",3819,3087,0.8083267871170463
+total_clicks_early,"(0.0, 10.0]",1417,654,0.46153846153846156
+total_clicks_early,"(10.0, 50.0]",3347,1209,0.36121900209142516
+total_clicks_early,"(50.0, 100.0]",3582,1045,0.2917364600781686
+total_clicks_early,"(100.0, 250.0]",7913,1990,0.2514848982686718
+total_clicks_early,"(250.0, 500.0]",6490,1282,0.1975346687211094
+total_clicks_early,"(500.0, 1000.0]",4339,706,0.16271030191288316
+total_clicks_early,"(1000.0, inf]",1686,183,0.10854092526690391
+active_days_early,"(-1.0, 0.0]",3819,3087,0.8083267871170463
+active_days_early,"(0.0, 3.0]",3584,1517,0.4232700892857143
+active_days_early,"(3.0, 7.0]",5252,1572,0.2993145468392993
+active_days_early,"(7.0, 14.0]",7995,1948,0.2436522826766729
+active_days_early,"(14.0, 21.0]",5564,1083,0.19464414090582316
+active_days_early,"(21.0, inf]",6379,949,0.14876939959241262
+avg_score_early,"(-1, 40]",1651,640,0.38764385221078135
+avg_score_early,"(40, 50]",835,299,0.35808383233532937
+avg_score_early,"(50, 60]",1714,454,0.26487747957992996
+avg_score_early,"(60, 70]",3333,736,0.22082208220822083
+avg_score_early,"(70, 80]",4907,836,0.1703688608110862
+avg_score_early,"(80, 101]",8249,1033,0.12522730027882167
+days_since_last_activity_early,"(-1.0, 0.0]",8811,1328,0.15072069004653274
+days_since_last_activity_early,"(0.0, 2.0]",7943,1647,0.20735238574845777
+days_since_last_activity_early,"(2.0, 7.0]",5975,1452,0.24301255230125524
+days_since_last_activity_early,"(7.0, 14.0]",3174,991,0.31222432262129807
+days_since_last_activity_early,"(14.0, inf]",2871,1651,0.5750609543712992
+n_missed_assessments_early,0,25759,4917,0.19088473931441438
+n_missed_assessments_early,1,6565,5043,0.7681645087585681
+n_missed_assessments_early,2+,269,196,0.7286245353159851
+n_submitted_assessments_early,0,11891,6146,0.5168614918846186
+n_submitted_assessments_early,1,17514,3529,0.20149594610026264
+n_submitted_assessments_early,2,2327,369,0.15857327030511387
+n_submitted_assessments_early,3+,861,112,0.13008130081300814

@@ -1,0 +1,8 @@
+Dataset,Total_Rows,Distinct_Rows,Duplicate_Rows
+assessments,206,206,0
+courses,22,22,0
+studentAssessment,173912,173912,0
+studentInfo,32593,32593,0
+studentRegistration,32593,32593,0
+studentVle,9868110,9868110,0
+vle,6364,6364,0

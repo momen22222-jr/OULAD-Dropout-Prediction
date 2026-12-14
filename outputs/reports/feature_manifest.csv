@@ -1,0 +1,43 @@
+column,role
+code_module,identifier (not a feature)
+code_presentation,identifier (not a feature)
+id_student,identifier (not a feature)
+dropout_target,target (not a feature)
+module_presentation_length,feature
+presentation_season,feature
+gender,feature
+region,feature
+highest_education,feature
+imd_band,feature
+age_band,feature
+disability,feature
+num_of_prev_attempts,feature
+studied_credits,feature
+total_clicks_early,feature
+active_days_early,feature
+avg_clicks_per_active_day_early,feature
+max_daily_clicks_early,feature
+total_resource_day_interactions_early,feature
+n_unique_resources_early,feature
+n_unique_activity_types_early,feature
+clicks_pre_start,feature
+clicks_week_1_early,feature
+clicks_week_2_early,feature
+clicks_week_3_early,feature
+clicks_week_4_early,feature
+weekly_click_trend_early,feature
+first_activity_date_early,feature
+last_activity_date_early,feature
+days_since_last_activity_early,feature
+has_early_vle_activity,feature
+n_submitted_assessments_early,feature
+n_submitted_due_assessments_early,feature
+n_due_assessments_early,feature
+n_missed_assessments_early,feature
+submission_rate_early,feature
+avg_score_early,feature
+weighted_avg_score_early,feature
+avg_days_late_early,feature
+n_late_assessments_early,feature
+n_banked_assessments_early,feature
+has_early_submission,feature

@@ -1,0 +1,43 @@
+column,type,role,source,definition,missing_values
+code_module,StringType(),identifier (not a feature),studentInfo,Module code (AAA-GGG). Part of the student-presentation key.,"Never missing; identifier, not a feature."
+code_presentation,StringType(),identifier (not a feature),studentInfo,Presentation code (year + B Feb / J Oct). Part of the key.,"Never missing; identifier, not a feature."
+id_student,LongType(),identifier (not a feature),studentInfo,Student identifier. Part of the key; use for group splits.,"Never missing; identifier, not a feature."
+dropout_target,IntegerType(),target (not a feature),derived from studentInfo.final_result,"Binary target: 1 = Withdrawn (dropout), 0 = Pass/Fail/Distinction.",Never missing (validated).
+module_presentation_length,IntegerType(),feature,courses,Course presentation length in days.,Never missing.
+presentation_season,StringType(),feature,derived from code_presentation,'B' February-start or 'J' October-start presentation.,Never missing.
+gender,StringType(),feature,studentInfo,Student gender (F/M).,Never missing.
+region,StringType(),feature,studentInfo,Student region (13 UK/Ireland regions).,Never missing.
+highest_education,StringType(),feature,studentInfo,Highest education level (5 levels).,Never missing.
+imd_band,StringType(),feature,studentInfo,Index of multiple deprivation band (11 bands).,"Missing for 1,111 students (3.41%); keep as own category or impute in modelling."
+age_band,StringType(),feature,studentInfo,"Age band (0-35, 35-55, 55<=).",Never missing.
+disability,StringType(),feature,studentInfo,Disability flag (Y/N).,Never missing.
+num_of_prev_attempts,IntegerType(),feature,studentInfo,Number of previous attempts at the presentation (0-6).,Never missing.
+studied_credits,IntegerType(),feature,studentInfo,Credits studied so far (30-655).,Never missing.
+total_clicks_early,LongType(),feature,student_engagement_early,Total VLE clicks in the first four weeks (date < 28).,0-filled where no early activity.
+active_days_early,LongType(),feature,student_engagement_early,Distinct days with clicks > 0 in the first four weeks.,0-filled where no early activity.
+avg_clicks_per_active_day_early,DoubleType(),feature,student_engagement_early,Mean daily clicks across active days.,0-filled where no early activity.
+max_daily_clicks_early,LongType(),feature,student_engagement_early,Largest single-day click total in the first four weeks.,0-filled where no early activity.
+total_resource_day_interactions_early,LongType(),feature,student_engagement_early,Sum over days of distinct resources used per day.,0-filled where no early activity.
+n_unique_resources_early,LongType(),feature,student_vle_early,Distinct learning resources (id_site) accessed in the first four weeks.,0-filled where no early activity.
+n_unique_activity_types_early,LongType(),feature,student_vle_early joined to vle,Distinct VLE activity_type values accessed in the first four weeks.,0-filled where no early activity.
+clicks_pre_start,LongType(),feature,student_vle_daily_early,Clicks before presentation day 0 (pre-start access).,0-filled where none.
+clicks_week_1_early,LongType(),feature,student_vle_daily_early,Clicks on days 0-6 (week 1).,0-filled where none.
+clicks_week_2_early,LongType(),feature,student_vle_daily_early,Clicks on days 7-13 (week 2).,0-filled where none.
+clicks_week_3_early,LongType(),feature,student_vle_daily_early,Clicks on days 14-20 (week 3).,0-filled where none.
+clicks_week_4_early,LongType(),feature,student_vle_daily_early,Clicks on days 21-27 (week 4).,0-filled where none.
+weekly_click_trend_early,LongType(),feature,derived,Week-4 clicks minus week-1 clicks.,0-filled where no early activity.
+first_activity_date_early,IntegerType(),feature,student_engagement_early,First active day (course-relative) in the first four weeks.,"Null for 3,819 students with no early activity."
+last_activity_date_early,IntegerType(),feature,student_engagement_early,Last active day (course-relative) in the first four weeks.,"Null for 3,819 students with no early activity."
+days_since_last_activity_early,IntegerType(),feature,derived,27 minus last_activity_date_early (recency at prediction point).,"Null for 3,819 students with no early activity."
+has_early_vle_activity,IntegerType(),feature,derived,"1 if any VLE activity before day 28, else 0.",Never missing.
+n_submitted_assessments_early,LongType(),feature,studentAssessment,Assessments submitted with date_submitted < 28.,0-filled where none submitted.
+n_submitted_due_assessments_early,LongType(),feature,studentAssessment joined to assessments,"Of assessments due before day 28, how many were submitted before day 28.",0-filled where none.
+n_due_assessments_early,LongType(),feature,assessments,Assessments due before day 28 in this presentation (assessments.date < 28).,"0 where nothing due (5,468 students)."
+n_missed_assessments_early,LongType(),feature,derived,n_due_assessments_early minus n_submitted_due_assessments_early.,0-filled where nothing missed.
+submission_rate_early,DoubleType(),feature,derived,n_submitted_due / n_due assessments due before day 28.,"Null for 5,468 students where nothing was due (rate undefined)."
+avg_score_early,DoubleType(),feature,studentAssessment,Mean score of submissions before day 28.,"Null for 11,904 students with no early scored submission."
+weighted_avg_score_early,DoubleType(),feature,studentAssessment joined to assessments,Weight-weighted mean early score (weight from assessments).,"Null for 13,724 students (no early submission, all scores null, or only zero-weight assessments)."
+avg_days_late_early,DoubleType(),feature,studentAssessment joined to assessments,Mean (date_submitted - due_date) over early submissions; negative = early.,"Null for 11,891 students with no early submission."
+n_late_assessments_early,LongType(),feature,studentAssessment joined to assessments,Early submissions made after their due date.,0-filled where none late.
+n_banked_assessments_early,LongType(),feature,studentAssessment,Early submissions with is_banked = 1.,0-filled where none banked.
+has_early_submission,IntegerType(),feature,derived,"1 if any submission before day 28, else 0.",Never missing.

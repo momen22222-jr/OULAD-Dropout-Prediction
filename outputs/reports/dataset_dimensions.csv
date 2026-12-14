@@ -1,0 +1,8 @@
+Dataset,Rows,Columns
+assessments,206,6
+courses,22,3
+studentAssessment,173912,5
+studentInfo,32593,12
+studentRegistration,32593,5
+studentVle,9868110,6
+vle,6364,6
