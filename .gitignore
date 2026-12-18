@@ -17,3 +17,4 @@ venv/
 
 # macOS files
 .DS_Store
+models/best_model.joblib
