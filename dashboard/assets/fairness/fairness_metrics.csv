@@ -1,0 +1,21 @@
+attribute,group,count,accuracy,precision,recall,f1,selection_rate
+Gender,Group 1,,0.8230,0.8156,0.5356,0.6465,0.1985
+Gender,Group 2,,0.7991,0.7635,0.5399,0.6325,0.2265
+Region,Ireland,220,,,0.3750,,
+Region,Wales,401,,,0.4037,,
+Region,Scotland,682,,,0.4293,,
+Region,East Anglian Region,658,,,0.4734,,
+Region,North Region,388,,,0.5267,,
+Region,East Midlands Region,480,,,0.5294,,
+Region,South Region,635,,,0.5429,,
+Region,South West Region,491,,,0.5549,,
+Region,Yorkshire Region,410,,,0.5649,,
+Region,West Midlands Region,558,,,0.5683,,
+Region,South East Region,422,,,0.5887,,
+Region,London Region,659,,,0.6026,,
+Region,North Western Region,577,,,0.6633,,
+Education,A Level or Equivalent,2863,0.8250,0.8000,0.5207,0.6308,
+Education,HE Qualification,972,0.8128,0.7559,0.4739,0.5826,
+Education,Lower Than A Level,2592,0.7936,0.7884,0.5738,0.6642,
+Education,No Formal quals,87,0.7126,0.5926,0.5333,0.5614,
+Education,Post Graduate Qualification,67,0.8806,0.8333,0.4167,0.5556,
